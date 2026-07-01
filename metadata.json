@@ -1,0 +1,6 @@
+{
+  "name": "Autocorrect Tool",
+  "description": "A full-stack text editor that reviews drafts, suggests focused fixes, and lets users apply changes one by one.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
